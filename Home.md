@@ -47,10 +47,10 @@ movie.
 
 
 # Display Movies
-     This is simple function that display all the movie list.
+This is simple function that display all the movie list.
 
 # Delete Movie
-     This function take the movie ID as input, search for that movie and if the movie founds 
+This function take the movie ID as input, search for that movie and if the movie founds 
 delete it other wise show error message (Movie does't exist). 
 
 # Storing data
