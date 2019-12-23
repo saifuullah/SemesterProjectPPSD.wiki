@@ -32,7 +32,7 @@ Seats and movie format (2d or 3d).
 
 
 # Booking Seats
-       Booking seats is in important function that book seats for the customer for a specific movie.
+Booking seats is in important function that book seats for the customer for a specific movie.
 This function takes customer information like Name,Phone_number and numbers of seats the customer 
 wants to reserved. This data is stored in the customer class object having a unique id (so the data 
 could easily be extracted). This Function also keep a record of the available seats for all movies 
