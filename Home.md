@@ -41,7 +41,7 @@ user about it.
 
 
 # Edit Movie Data
-      This function will edit the Movie information. This will take all the movie information from 
+This function will edit the Movie information. This will take all the movie information from 
 the user and edit them. This function need Movie ID as input in order to search for the required 
 movie.
 
@@ -54,11 +54,11 @@ movie.
 delete it other wise show error message (Movie does't exist). 
 
 # Storing data
-     While the most important thing that we focuses more in the project is to store the entire data
+While the most important thing that we focuses more in the project is to store the entire data
 and restore them when the program restart so that all the data is again loaded in RAM. For this 
 task we made two functions that stores and load all the information in TXT and load them again. 
   ### 1) Store_movieData            2) Load_movieData
 
 # Tasks Divisions
-    We divided all the tasks into three parts so that each group member can do their own work
+We divided all the tasks into three parts so that each group member can do their own work
 and upload their codes.  
