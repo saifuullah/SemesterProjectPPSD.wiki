@@ -24,6 +24,10 @@ previous version which is free from error we have to restore that commit.
 
 #  Tasks
        The main functionalities that we want to achieve in this project are following:
+
+
+
+
   ## Data Entry 
         The first task is to make functions that take information about the movie from the user. 
 This information is stored in the objects. Movie attributes are ID,Name,Show_Time,Show_date,Price,
@@ -56,7 +60,7 @@ delete it other wise show error message (Movie does't exist).
      While the most important thing that we focuses more in the project is to store the entire data
 and restore them when the program restart so that all the data is again loaded in RAM. For this 
 task we made two functions that stores and load all the information in TXT and load them again. 
-  ### 1) Store_movieData      ### 2) Load_movieData
+  ### 1) Store_movieData            2) Load_movieData
 
 ## Tasks Divisions
     We divided all the tasks into three parts so that each group member can do their own work
