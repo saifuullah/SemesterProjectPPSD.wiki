@@ -49,10 +49,10 @@ the user and edit them. This function need Movie ID as input in order to search 
 movie.
 
 
-#  Display Movies
+# Display Movies
      This is simple function that display all the movie list.
 
-#  Delete Movie
+# Delete Movie
      This function take the movie ID as input, search for that movie and if the movie founds 
 delete it other wise show error message (Movie does't exist). 
 
