@@ -26,7 +26,7 @@ This is a PPSD project, in which we are asked to develop a system of our choice 
 
 
 # Data Entry 
-        The first task is to make functions that take information about the movie from the user. 
+The first task is to make functions that take information about the movie from the user. 
 This information is stored in the objects. Movie attributes are ID,Name,Show_Time,Show_date,Price,
 Seats and movie format (2d or 3d). 
 
